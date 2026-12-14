@@ -1,2 +1,3 @@
 # fast-kit-ddfa
-Automated task runner utilities
+
+Lightweight task runner utilities.
